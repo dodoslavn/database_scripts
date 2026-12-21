@@ -1,2 +1,2 @@
-# database_scripts
+# Database scripts
 My scripts for database systems
